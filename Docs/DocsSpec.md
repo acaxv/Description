@@ -1,5 +1,5 @@
 ---
-title: 文档规范说明（DocSpec）
+title: 文档规范说明（DocsSpec）
 version: 1.0.0
 status: Draft
 owner: 文档负责人 / 技术负责人
@@ -7,7 +7,7 @@ last_updated: 2026-01-01
 review_cycle: 每季度
 ---
 
-# DocSpec.md
+# DocsSpec.md
 
 ## 1. 目的
 
